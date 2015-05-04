@@ -27,8 +27,8 @@
 | overwrite | false | true/false | |
 | filter_blur | false | true/false/{number >0} | true = 1 pass |
 | filter_grayscale | false | true/false/{number 0=>100} | true = 100, when number is used is the value of opacity |
-| filter_brightness | false | false/{numerb -255=>255} | |
-| filter_contrast | false | false/{numerb -100=>100} | |
+| filter_brightness | false | false/{number -255=>255} | |
+| filter_contrast | false | false/{number -100=>100} | |
 | filter_colorize | false | | |
 | filter_edges | false | true/false | |
 | filter_emboss | false | true/false | |
@@ -36,7 +36,7 @@
 | filter_opacity | false | false/{number 0=>100} | |
 | filter_sepia | false | true/false | |
 | filter_sketch | false | true/false | |
-| filter_smooth | false | false/{numerb -10=>10} | |
+| filter_smooth | false | false/{number -10=>10} | |
 | filter_pixelate | false | false/{number >0} | |
 | filter_overlay | false | | |
 | imgclass | | | view `image_class` |
